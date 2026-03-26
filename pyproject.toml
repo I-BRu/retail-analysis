@@ -1,0 +1,22 @@
+[project]
+name = "retail_analysis"
+version = "0.1.0"
+description = "A retail data analysis and visualization package"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.30.0",
+    "pandas>=2.0.0",
+    "plotly>=5.18.0",
+    "watchdog==6.0.0",
+    "scikit-learn>=1.3.0",
+    "lifelines>=0.27.0",
+    "tslearn>=0.6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = []
